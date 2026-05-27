@@ -1,0 +1,146 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <meta name="keyword" content="tcdd ulasim" >
+        <meta name="descrition" content="tcdd ulasim.">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <title>TCDD ULAŞIM</title>
+
+    </head>
+    <body>
+        <header>
+           
+        </header>
+        <main>
+            <div class="personel-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Personel Kayıt</p>
+               <form id="personelForm">
+
+    <input type="text" name="p_id" placeholder="ID">
+    <input type="text" name="ad" placeholder="AD">
+    <input type="text" name="soyad" placeholder="SOYAD">
+
+    <input type="text" name="gorev" placeholder="c veya h">
+
+    <input type="button" value="KAYIT" onclick="kaydet()">
+
+</form>
+
+
+
+            </div>
+             <div class="personel-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Kayıtlı Personel</p>
+               <table>
+        <thead>
+            <tr>
+                <th>Personel ID</th>
+                <th>Ad</th>
+                <th>Soyad</th>
+                <th>Görev</th>
+                <th>Güncelle</th>
+                <th>Sil</th>
+            </tr>
+        </thead>
+        <tbody id="personelTable"></tbody>
+            
+    </table>
+
+
+
+            </div>
+            <div class="tren-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Tren Kayıt</p>
+    <form id="trenForm">
+
+        <input type="text" name="t_id" placeholder="TREN ID">
+
+        <input type="text" name="c_id" placeholder="CONDUCTOR ID">
+
+        <input type="text" name="h_id" placeholder="HOSTES ID">
+
+        <input type="date" name="tarih">
+
+        <input type="button" value="KAYIT" onclick="trenKaydet()">
+
+    </form>
+</div>
+<div class="personel-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Kayıtlı Tren</p>
+               <table>
+        <thead>
+            <tr>
+                <th>Tren ID</th>
+                <th>Conductor ID</th>
+                <th>Hostes ID</th>
+                <th>Tarih</th>
+                <th>İşlem</th>
+                <th>Sil</th>
+            </tr>
+        </thead>
+
+        <tbody id="trenTable"></tbody>
+            
+    </table>
+
+
+
+            </div>
+
+            <div class="sefer-form-kayit">
+                
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Sefer Kayıt</p>
+                <form id="seferForm">
+
+    <input type="text" name="s_id" placeholder="SEFER ID">
+
+    <input type="text" name="t_id" placeholder="TREN ID">
+
+    <input type="text" name="nereden" placeholder="NEREDEN">
+
+    <input type="text" name="nereye" placeholder="NEREYE">
+
+    <input type="button"
+           value="KAYIT"
+           onclick="seferKaydet()">
+
+</form>
+
+            </div>
+        </div>
+        <div class="personel-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Kayıtlı Sefer</p>
+              <table>
+        <thead>
+            <tr>
+                <th>Sefer ID</th>
+                <th>Tren ID</th>
+                <th>Nereden</th>
+                <th>Nereye</th>
+            <th>tarih</th>
+                <th>İşlem</th>
+                <th>Sil</th>
+            </tr>
+        </thead>
+
+        <tbody id="seferTable"></tbody>
+            
+    </table>
+
+
+
+            </div>
+        </main>
+        <footer>
+            
+        </footer>
+        <script src="app.js"></script>
+        <script>
+personelListele();
+trenListele();
+seferListele();
+</script>
+    </body>
+</html>

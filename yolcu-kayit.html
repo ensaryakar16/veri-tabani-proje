@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <meta name="keyword" content="tcdd ulasim" >
+        <meta name="descrition" content="tcdd ulasim.">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <title>TCDD ULAŞIM</title>
+
+    </head>
+    <body>
+        <header>
+           
+        </header>
+        <main>
+            <div class="personel-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Yolcu Kayıt</p>
+              <form id="yolcuForm">
+
+    <input type="text" name="y_id" placeholder="YOLCU ID">
+
+    <input type="text" name="ad" placeholder="AD">
+
+    <input type="text" name="soyad" placeholder="SOYAD">
+
+    <input type="date" name="d_tarihi">
+
+    <input type="text" name="cinsiyet" placeholder="CİNSİYET">
+
+    <input type="text" name="yas" placeholder="YAŞ">
+
+</form>
+
+
+
+            </div>
+             <div class="personel-form-kayit">
+                <p style="font-size:40px;font-weight: bold;margin-left: 400px;color:red;">Kayıtlı Sefer</p>
+               <table>
+        <thead>
+            <tr>
+                <th>Sefer ID</th>
+                <th>nereye</th>
+                <th>nereden</th>
+                <th>t_id</th>
+                <th>tarih</th>
+                <th>Sefer Seç</th>
+            </tr>
+        </thead>
+        <tbody id="seferTable"></tbody>
+            
+    </table>
+
+
+
+            
+        </main>
+        <footer>
+            
+        </footer>
+        <script src="app.js"></script>
+        <script>seferListele2();</script>
+        
+    </body>
+</html>
